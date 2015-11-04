@@ -1,3 +1,3 @@
 Welcome to the Fire Dragon wiki!
 
- * [[Design Decisions]]
+ * [[Design and Background]]
