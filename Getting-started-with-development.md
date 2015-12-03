@@ -48,15 +48,15 @@ Fire Dragon consists of two parts: the server and the ember.js project.
 
 The `server` directory contains the Golang sources for the server. The server has three important tasks:
 
- 1. Serve hosted content (URLs, text, images, etc.). By default hosted content is available at http://127.0.0.1.xip.io/
- 1. Serve the API for managing content at http://api.127.0.0.1.xip.io/
- 1. Serve the web administrator interface (the Ember.js app) at http://admin.127.0.0.1.xip.io/
+ 1. Serve hosted content (URLs, text, images, etc.). By default hosted content is available at http://127.0.0.1.xip.io:8042/
+ 1. Serve the API for managing content at http://api.127.0.0.1.xip.io:8042/
+ 1. Serve the web administrator interface (the Ember.js app) at http://admin.127.0.0.1.xip.io:8042/
 
 The API and Admin are hosted on subdomains so their URL paths do not interfere with shortened content URLs on the main domain.
 
 ### The Client
 
-The `client` directory contains an Ember.js project, used by the owner/administrator to create content and perform other administrator tasks. It's, by default, hosted on http://admin.127.0.0.1.xip.io/. This project uses `ember-cli` to make life easy. 
+The `client` directory contains an Ember.js project, used by the owner/administrator to create content and perform other administrator tasks. It's, by default, hosted on http://admin.127.0.0.1.xip.io:8042/. This project uses `ember-cli` to make life easy. 
 
 ## Makefiles
 
