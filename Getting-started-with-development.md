@@ -30,7 +30,7 @@ You'll also need Node.js and NPM for the Ember.js application. Installing is as 
 
 You might be tempted to do a quick `git clone`, but if you've got Golang installed, it's much easier to do:
 
-    go get github.com/ariejan/firedragon
+    go get github.com/ariejan/firedragon/server
 
 This will checkout the code to `~/go/src/github.com/ariejan/firedragon` and make sure the Golang part of Fire Dragon feels right at home.
 
