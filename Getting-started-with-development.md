@@ -26,6 +26,20 @@ You'll also need Node.js and NPM for the Ember.js application. Installing is as 
 
     brew install node npm
 
+## Get the code
+
+You might be tempted to do a quick `git clone`, but if you've got Golang installed, it's much easier to do:
+
+    go get github.com/ariejan/firedragon
+
+This will checkout the code to `~/go/src/github.com/ariejan/firedragon` and make sure the Golang part of Fire Dragon feels right at home.
+
+## The Database
+
+No worries here, my friend. You don't have to install any third party database servers as Fire Dragon's server uses an embedded key-value store named [BoltDB](https://github.com/boltdb/bolt). Bolt serves our purposes well and takes away a lot of complexity for end-users installing Fire Dragon. 
+
+You will notice that, once you run the server, a file named `firedragon.db` will appear. This is where Bolt stores all its data. It's safe to remove this file if you want to get rid of it. It's already ignored by git. 
+
 ## Project setup
 
 Fire Dragon consists of two parts: the server and the ember.js project. 
