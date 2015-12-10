@@ -30,9 +30,15 @@ You'll also need Node.js and NPM for the Ember.js application. Installing is as 
 
 It's best to checkout your code in you `$GOPATH`, so building the entire app will work as expected.
 
+    go get github.com/ariejan/firedragon/server
+
+This should create `$GOPATH/src/github.com/ariejan/firedragon` with the entire project in it. If this does, for some reason, not work, first create an issue, next try to clone the repo manually. 
+
     mkdir -p $GOPATH/src/github.com/ariejan
     cd $GOPATH/src/github.com/ariejan
     git clone https://github.com/ariejan/firedragon
+
+We use Godep (installed via `make setup`) to manage dependencies, `go get` should handle things for you already. If you use new libraries, be sure to run `godep save` to store them in the repository.
 
 ## The Database
 
